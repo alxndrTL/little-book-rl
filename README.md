@@ -1,8 +1,16 @@
 # The Little Book of Reinforcement Learning
 
-This is the associated GitHub page of the Little Book of Reinforcement Learning.
+This is the associated GitHub repo of the Little Book of Reinforcement Learning.
 
 This book is a short introduction to Reinforcement Learning, from the basics to applied algorithms.
+
+Download the PDF for free here:
+- [English version (V1.1)](https://github.com/alxndrTL/little-book-rl/releases/latest/download/little-book-rl-en.pdf)
+- [French version (V1.1)](https://github.com/alxndrTL/little-book-rl/releases/latest/download/little-book-rl-fr.pdf)
+
+Or print one for yourself:
+- [English version (V1.1)](https://www.amazon.com/dp/B0H3W5PJH6)
+- [French version (V1.1)](https://www.amazon.fr/dp/B0H3W5PJH6)
 
 ![book](assets/poster_livre.png)
 
@@ -13,10 +21,8 @@ More precisely:
 
 More material is subject to be added along the way in this repo.
 
-You can print one for youself [here](https://www.amazon.fr/Little-Book-Reinforcement-Learning/dp/B0H3W5PJH6/ref=sr_1_1?crid=3H05NR7B52374&dib=eyJ2IjoiMSJ9.iKUkH6NQiRsFi6D8ARdAPQ.DYkU1dqtml5IBfMqGdpZBANbkpYtC4qDpIUYvxVtRJA&dib_tag=se&keywords=alexandre+torres+leguet&qid=1783721422&sprefix=alexandre+tor%2Caps%2C212&sr=8-1).
-
-Versions of the book : 
+Versions of the book :
+- V1.1 (December 2026) : fixed a few typos, added the French version
 - V1 (June 2026)
 
-The book is distributed under a non-commercial Creative Commons license (CC BY-SA 4.0).
-
+The book is distributed under the Creative Commons license (CC BY-SA 4.0).
