@@ -12,6 +12,8 @@ Or print one for yourself:
 - [English version (V1.1)](https://www.amazon.com/dp/B0H3W5PJH6)
 - [French version (V1.1)](https://www.amazon.fr/dp/B0H3W5PJH6)
 
+Once you have read it, please answer [this form](https://docs.google.com/forms/d/e/1FAIpQLSeWC42aSGVX9mzpsNh6vQayjnRmxEhpVZsngi7E6GBHfDnipg/viewform?usp=dialog) so that I can make the following versions better !
+
 ![book](assets/poster_livre.png)
 
 In this repo, along with the book itself, you can find the supplementary material of the book.
