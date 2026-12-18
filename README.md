@@ -8,6 +8,8 @@ Download the PDF for free here:
 - [English version (V1.1)](https://github.com/alxndrTL/little-book-rl/releases/latest/download/little-book-rl-en.pdf)
 - [French version (V1.1)](https://github.com/alxndrTL/little-book-rl/releases/latest/download/little-book-rl-fr.pdf)
 
+For e-readers, download the [English EPUB (V1.1)](assets/little-book-rl-en-v1.1.epub?raw=true).
+
 Or print one for yourself:
 - [English version (V1.1)](https://www.amazon.com/dp/B0H3W5PJH6)
 - [French version (V1.1)](https://www.amazon.fr/dp/B0H3W5PJH6)
